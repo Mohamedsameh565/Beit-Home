@@ -1,4 +1,4 @@
-import { properties } from '../data/properties';
+import { properties } from '../Data/properties';
 import styles from './Dashboard.module.css';
 
 const formatPrice = (price) => `${price.toLocaleString('en-US')} EGP`;

@@ -1,5 +1,5 @@
 import { useParams, Link } from 'react-router-dom';
-import { properties } from '../data/properties';
+import { properties } from '../Data/properties';
 import styles from './PropertyDetails.module.css';
 
 const formatPrice = (price, type) =>

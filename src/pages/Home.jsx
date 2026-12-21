@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { properties } from '../data/properties';
+import { properties } from '../Data/properties';
 import SearchBar from '../components/SearchBar';
 import Filters from '../components/Filters';
 import PropertyCard from '../components/PropertyCard';
