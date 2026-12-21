@@ -1,0 +1,99 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.heading {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text);
+}
+
+.sub {
+  margin: -12px 0 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.stat {
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.statLabel {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.statValue {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.table {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--card);
+}
+
+.head,
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1.6fr 0.8fr 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 20px;
+}
+
+.head {
+  background: var(--brand-soft);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.row {
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.row:hover {
+  background: var(--brand-soft);
+}
+
+.name {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.price {
+  font-weight: 700;
+  color: var(--brand);
+}
+
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .head,
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
